@@ -1,3 +1,3 @@
-• TC1 (Snabbincheckning – Giltig QR-kod & betalning): Givet att en båtägare skannar en giltig QR-kod vid en ledig båtplats, När betalningen genomförs framgångsrikt, Så ska rätt elstolpe aktiveras automatiskt och en bekräftelse visas i appen.
-• TC2 (Snabbincheckning – Nätverksavbrott vid betalning): Givet att en båtägare genomför en betalning, När nätverksanslutningen försvinner eller mobilen växlar mellan Wi-Fi och mobildata, Så ska appen inte krascha, betalningsstatusen hanteras korrekt och kunden inte debiteras två gånger.
-• TC3 (Säsongsbokning – Samtidig bokning av samma plats): Givet att endast en båtplats är ledig, När två kunder försöker boka samma plats samtidigt, Så ska endast en bokning godkännas och den andra kunden informeras om att platsen inte längre är tillgänglig.
+TC1: En bokning på tre timmar godkänns.
+TC2: En bokning på fem timmar nekas.
+TC3: En bokning på två timmar godkänns.
